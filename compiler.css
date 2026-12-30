@@ -1,0 +1,30 @@
+[hidden]{display:none!important}
+.columns.codegrid{grid-template-columns:minmax(0, .88fr) minmax(0, 1.22fr)}
+.workbench{grid-template-columns:minmax(0,1.85fr) minmax(290px,1fr)}
+.bench{border-radius:12px;min-width:0}
+.toolbar{padding:15px 19px;gap:5px;background:#242426;color:#fafafa;border-bottom:1px solid #383838}
+.toolbar .actions{gap:12px}.toolbar .link{font-size:.84rem;color:#ffb28a}.toolbar .link:hover{background:none;color:#fff;text-decoration:underline}
+.toolbar .row{gap:8px}.toolbar svg{color:#ff8553}
+.editwrap{display:grid;grid-template-columns:45px minmax(0,1fr);background:#111113;color:#f4f4f5;height:clamp(315px,40vh,535px)}
+#editor,#lineNumbers{height:100%;tab-size:4;white-space:pre;padding:16px 12px;margin:0;border:0;border-radius:0;font:14px/1.65 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:0}
+#editor{resize:none;outline-offset:-2px;background:transparent;color:inherit;overflow:auto;caret-color:#ff8553}
+#editor::selection{background:#8f412a;color:#fff}
+#lineNumbers{color:#8b8b93;text-align:right;border-right:1px solid #26262b;user-select:none;overflow:hidden;padding-bottom:55px}
+.benchbody{padding:17px 20px 19px}
+.field.stdin{margin:11px 0}.field.stdin textarea,.customcase textarea{background:var(--bg);color:var(--ink);font:14px/1.4 ui-monospace,monospace}
+.runbar{padding:4px 0 16px}
+.suite{background:var(--soft);color:var(--accent);border-color:transparent}
+#testCount{padding:1px 5px;border-radius:5px;background:var(--card);font-size:.82rem}
+#stopJava{color:var(--red)}.shortcut{margin-left:auto;font-size:.77rem}.console{border-top:1px solid var(--line);padding-top:15px}
+#runState{font-size:.9rem;color:var(--muted);margin-top:6px}
+#runState.okText,.accepted summary{color:var(--green)}#runState.errorText,.rejected summary{color:var(--red)}
+#runState.running:before{content:"";display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;margin-right:7px;vertical-align:-2px;animation:loop .9s linear infinite}
+@keyframes loop{to{transform:rotate(360deg)}}
+#runOutput pre{white-space:pre-wrap;max-height:295px;overflow:auto;padding:12px;margin:8px 0 0;line-height:1.55;overflow-wrap:anywhere}
+.caseResult{padding:12px 0 1px;border-top:1px solid var(--line);margin-top:12px;font-size:.93rem}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.compare>*{min-width:0}
+.customcase{border-top:1px solid var(--line);margin-top:14px;padding-top:11px}
+.customcase .field{margin-top:6px;gap:4px}
+@media(max-width:1160px){.columns.codegrid{grid-template-columns:minmax(305px,.85fr) minmax(0,1.2fr);gap:13px}.benchbody{padding:14px}.runbar .shortcut{display:none}}
+@media(max-width:795px){.columns.codegrid,.columns.workbench{grid-template-columns:minmax(0,1fr)}.codegrid>.stack{display:contents}.codegrid>.stack>*{order:3}.codegrid>.stack>section:first-child{order:1}.codegrid>.bench{order:2}.editwrap{grid-template-columns:34px minmax(0,1fr)}#lineNumbers,#editor{padding-inline:8px;font-size:13px}.toolbar{padding-inline:14px}.toolbar .actions{gap:9px}.toolbar .link{font-size:.8rem}.runbar button{padding:10px 12px}.runbar{gap:7px}.benchbody{padding:13px}}
